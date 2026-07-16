@@ -7,6 +7,8 @@
 
 A modern, machine learning-powered web application that instantly predicts whether a loan application will be approved or rejected based on user financial details.
 
+### 🚀 **[Try the Live App Here!](https://loan-prediction-app-2ktg98nzkcuzfynhde2rmu.streamlit.app/)**
+
 ---
 
 ## 🌟 Overview
